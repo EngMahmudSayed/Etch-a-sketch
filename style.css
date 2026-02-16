@@ -1,0 +1,21 @@
+@import "tailwindcss";
+:root {
+  --grid-width: 600px;
+  --accent-color: #04aa6d;
+  --inactive-color: rgba(0, 0, 0, 0.25);
+}
+
+.range-slider::-webkit-slider-thumb {
+  @apply appearance-none w-5 h-5 bg-blue-500   cursor-pointer;
+}
+
+.range-slider::-moz-range-thumb {
+  @apply w-5 h-5 bg-blue-500   cursor-pointer;
+}
+*,
+::after,
+::before,
+::backdrop,
+::file-selector-button {
+  box-sizing: content-box;
+}
